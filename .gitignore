@@ -1,0 +1,12 @@
+bin/
+obj/
+dist/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+*.pfx
+*.p12
+.env
+Thumbs.db
